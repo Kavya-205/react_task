@@ -1,0 +1,14 @@
+.carousel,
+.carousel-inner,
+.carousel-item {
+    height: 90vh; 
+    overflow: hidden;
+}
+
+.carousel-item img{
+  height: 100%;
+    width: auto;      /* Prevents horizontal stretching or compressing */
+    min-width: 100%;  /* Ensures the image always covers the full width */
+    object-fit: cover;
+    object-position: center;
+}
